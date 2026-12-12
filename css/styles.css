@@ -1,0 +1,66 @@
+html{
+    background-color: blanchedalmond;
+    display: flex;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    
+}
+
+main{
+    padding-top: 50px;
+}
+
+nav{ 
+    display: flex;
+    position:fixed;
+    background-color: rgb(245, 227, 189);
+    z-index: 1000;
+    justify-content: space-between;
+    height: 60px;
+    margin: -8px;
+
+}
+
+#page_link{
+    padding-top: 20px;
+    margin-right: -1;
+}
+
+#Hero{
+    background-color: white;
+    border-radius: 8px;
+    padding: 5px;
+    margin-top: 15px;
+}
+
+#Create_Task{
+    background-color: aliceblue;
+    border-radius: 8px;
+    padding: 5px;
+    margin-top: 15px;
+}
+
+#View_Task{
+    background-color: rgb(128, 158, 185);
+    border-radius: 8px;
+    padding: 5px;
+    margin-top: 15px;
+}
+
+footer{
+    background-color: rgb(184, 154, 110);
+    border-radius: 8px;
+    padding: 5px;
+    margin-top: 15px;
+}
+
+button{
+    background-color: aquamarine;
+    padding: 14px;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+img{
+    height: 300px;
+    width: auto;
+}
