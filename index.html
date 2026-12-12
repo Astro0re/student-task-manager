@@ -3,9 +3,47 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Task Manager</title>
+    <link rel="stylesheet" href="./css/styles.css">
 </head>
 <body>
-    
+    <nav>
+        <div>
+        <h5>TaskManager</h5>
+        </div>
+        
+        <div>
+            <a href="#Create_Task">Create Task</a>
+            <a href="#View_Task">View Task</a>
+        </div>
+    </nav>
+    <main>
+    <div id="Hero">
+        <h1>Welcome Student</h1>
+        <p>Hello student, welcome to your all inclusive management system;</p>
+        <p>Organise Acadmemic Activities</p>
+        <p>Track Assignments</p>
+        <p>Monitor Deadlines</p>    
+    </div>
+
+    <div id="Create_Task">
+        <button>Create Task</button>
+        <p>Requirements: Title, Description(Assignments, Projects, Examinations, Presonal Activities), Course/Subject, Due Date, Priority(Low,Mid,High)</p>
+        <p>Plan: Button click Renders form with inputs, submit button createns new objects to a class</p>
+    </div>
+
+    <div id="View_Task">
+        <button>View Task</button>
+        <p>Requirements: View all,Mark as complete, Edit, Delete, Search, Filter by Priority  </p>
+        <p>Plan: List all, Search bar, Checkbox(if clicked complet = True), delete = pop (by index), priority button(when clicked, only true values are rendered)</p>
+
+        <button>Categories</button>
+        <p>(Assignments, Projects, Examinations, Presonal Activities)</p>
+        <p>If true based on inputs</p>
+    </div>
+    </main>
+    <footer>
+        <span>Created by Oreofeoluwa fesobi</span>
+    </footer>
 </body>
 </html>
