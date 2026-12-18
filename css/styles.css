@@ -1,66 +1,196 @@
-html{
-    background-color: blanchedalmond;
-    display: flex;
-    font-family:Georgia, 'Times New Roman', Times, serif;
-    
+* {
+    box-sizing: border-box;
 }
 
-main{
-    padding-top: 50px;
+body {
+    margin: 0;
+    background: blanchedalmond;
+    color: #222;
+    font-family: Georgia, "Times New Roman", serif;
 }
 
-nav{ 
+.nav {
+    width: 100%;
+    height: 70px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 10;
     display: flex;
-    position:fixed;
-    background-color: rgb(245, 227, 189);
-    z-index: 1000;
+    align-items: center;
     justify-content: space-between;
-    height: 60px;
-    margin: -8px;
-
+    padding: 0 30px;
+    background: antiquewhite;
+    border-bottom: 1px solid #d6b98c;
 }
 
-#page_link{
-    padding-top: 20px;
-    margin-right: -1;
+.nav h2 {
+    margin: 0;
 }
 
-#Hero{
-    background-color: white;
+.nav-links {
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links a {
+    color: #635656;
+    text-decoration: none;
+}
+
+main {
+    max-width: 1100px;
+    margin: 70px auto 0;
+    padding: 20px;
+}
+
+section {
+    margin-bottom: 20px;
+    padding: 20px;
     border-radius: 8px;
-    padding: 5px;
-    margin-top: 15px;
 }
 
-#Create_Task{
-    background-color: aliceblue;
-    border-radius: 8px;
-    padding: 5px;
-    margin-top: 15px;
+#Hero {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    background: white;
 }
 
-#View_Task{
-    background-color: rgb(128, 158, 185);
-    border-radius: 8px;
-    padding: 5px;
-    margin-top: 15px;
+.hero-copy {
+    flex: 1;
 }
 
-footer{
-    background-color: rgb(184, 154, 110);
-    border-radius: 8px;
-    padding: 5px;
-    margin-top: 15px;
+#Hero img {
+    width: 45%;
+    height: 300px;
+    object-fit: cover;
 }
 
-button{
-    background-color: aquamarine;
-    padding: 14px;
-    border-radius: 10px;
+.eyebrow {
+    font-size: 12px;
     font-weight: bold;
 }
 
-img{
-    height: 300px;
-    width: auto;
+#Create_Task {
+    background: aliceblue;
+}
+
+#intake {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+.form-field {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+label {
+    font-weight: bold;
+}
+
+input,
+select,
+button {
+    font-family: inherit;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #aaa;
+    border-radius: 5px;
+}
+
+button {
+    padding: 12px;
+    border: 0;
+    border-radius: 8px;
+    background: aquamarine;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.submit-button {
+    align-self: end;
+}
+
+#View_Task {
+    background: rgb(128, 158, 185);
+}
+
+.task-controls {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr auto;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.category-button {
+    display: none;
+}
+
+#Task_Render {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+.task-card {
+    padding: 15px;
+    border: 1px solid #777;
+    border-radius: 8px;
+    background: white;
+}
+
+.task-card h3,
+.task-card p {
+    margin: 6px 0;
+}
+
+.task-card input[type="checkbox"] {
+    width: 18px;
+}
+
+.task-actions {
+    display: flex;
+    gap: 8px;
+    margin-top: 10px;
+}
+
+footer {
+    margin-top: 20px;
+    padding: 15px;
+    background: rgb(184, 154, 110);
+    text-align: center;
+}
+
+@media (max-width: 700px) {
+    .nav {
+        padding: 0 15px;
+    }
+
+    main {
+        padding: 10px;
+    }
+
+    #Hero {
+        flex-direction: column;
+    }
+
+    #Hero img,
+    #intake,
+    #Task_Render,
+    .task-controls {
+        width: 100%;
+        grid-template-columns: 1fr;
+    }
+
+    #Hero img {
+        height: 220px;
+    }
 }
