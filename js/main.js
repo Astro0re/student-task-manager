@@ -40,9 +40,11 @@ form.addEventListener('submit', (event)=>{
     form.reset()
 })
 
+// Render Task Function
 function renderTasks(tasks) {
     render_create.textContent = ''
 
+    // Task Card Render
     tasks.forEach(element => {
         const card = document.createElement('div')
         card.className = 'task-card'
@@ -70,6 +72,7 @@ function renderTasks(tasks) {
             localStorage.setItem("task", JSON.stringify(task_store))
         })
 
+        // Edit Task Function 
         const card_edit = document.createElement('button')
         card_edit.textContent = 'Edit'
         card_edit.addEventListener('click', () => {
@@ -90,6 +93,7 @@ function renderTasks(tasks) {
             }
         })
 
+        // Delete Task Function 
         const card_delete = document.createElement('button')
         card_delete.id = 'task_delete'
         card_delete.textContent = 'Delete'
