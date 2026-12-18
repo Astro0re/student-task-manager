@@ -7,43 +7,106 @@
     <link rel="stylesheet" href="./css/styles.css">
 </head>
 <body>
-    <nav>
-        <div>
-        <h5>TaskManager</h5>
-        </div>
-        
-        <div>
+    <nav class="nav container">
+        <h2>TaskManager</h2>
+        <div class="nav-links">
             <a href="#Create_Task">Create Task</a>
             <a href="#View_Task">View Task</a>
         </div>
     </nav>
+    
     <main>
-    <div id="Hero">
-        <h1>Welcome Student</h1>
-        <p>Hello student, welcome to your all inclusive management system;</p>
-        <p>Organise Acadmemic Activities</p>
-        <p>Track Assignments</p>
-        <p>Monitor Deadlines</p>    
-    </div>
+        <section id="Hero">
+            <div class="hero-copy">
+                <p class="header-left">STUDENT WORKSPACE</p>
+                <h1>Welcome Student</h1>
+                <p>Keep assignments, projects, exams, and personal activities organised in one place.</p>
+                <ul>
+                    <li>Track assignments</li>
+                    <li>Monitor deadlines</li>
+                    <li>Stay organised</li>
+                </ul>
+            </div>
+            <img src="./images/unseen-studio-s9CC2SKySJM-unsplash.jpg" alt="Student studying at a desk">
+        </section>
 
-    <div id="Create_Task">
-        <button>Create Task</button>
-        <p>Requirements: Title, Description(Assignments, Projects, Examinations, Presonal Activities), Course/Subject, Due Date, Priority(Low,Mid,High)</p>
-        <p>Plan: Button click Renders form with inputs, submit button createns new objects to a class</p>
-    </div>
+        <section id="Create_Task">
+            <div class="section-heading">
+                <p class="header-left">NEW TASK</p>
+                <h2>Create Task</h2>
+            </div>
+            <form id="intake">
+                <div class="form-field">
+                    <label for="Title">Title</label>
+                    <input type="text" placeholder="Task title" id="Title" required>
+                </div>
 
-    <div id="View_Task">
-        <button>View Task</button>
-        <p>Requirements: View all,Mark as complete, Edit, Delete, Search, Filter by Priority  </p>
-        <p>Plan: List all, Search bar, Checkbox(if clicked complet = True), delete = pop (by index), priority button(when clicked, only true values are rendered)</p>
+                <div class="form-field">
+                    <label for="description">Category</label>
+                    <select name="Des" id="description" required>
+                        <option value="">Choose a category</option>
+                        <option value="Assign">Assignment</option>
+                        <option value="Proj">Projects</option>
+                        <option value="Exam">Examinations</option>
+                        <option value="Perso">Personal Activities</option>
+                    </select>
+                </div>
 
-        <button>Categories</button>
-        <p>(Assignments, Projects, Examinations, Presonal Activities)</p>
-        <p>If true based on inputs</p>
-    </div>
+                <div class="form-field">
+                    <label for="Course">Course</label>
+                    <input type="text" placeholder="Course or subject" id="Course" required>
+                </div>
+
+                <div class="form-field">
+                    <label for="Due_Date">Due Date</label>
+                    <input type="date" id="Due_Date" required>
+                </div>
+                
+                <div class="form-field">
+                    <label for="priority">Priority</label>
+                    <select name="Pri" id="priority" required>
+                        <option value="">Choose priority</option>
+                        <option value="High">High</option>
+                        <option value="Mid">Mid</option>
+                        <option value="Low">Low</option>
+                    </select>
+                </div>
+
+                <button class="submit-button" type="submit">Add Task</button>
+            </form>
+        </section>
+
+        <section id="View_Task">
+            <div class="section-heading">
+                <p class="header-left">TASK LIST</p>
+                <h2>Your Tasks</h2>
+            </div>
+
+            <div class="task-controls">
+                <input type="text" id="Task_Search" placeholder="Search title or course">
+                <select id="Priority_Filter" aria-label="Filter by priority">
+                    <option value="">All Priorities</option>
+                    <option value="High">High</option>
+                    <option value="Mid">Mid</option>
+                    <option value="Low">Low</option>
+                </select>
+                <select id="Category_Filter" aria-label="Filter by category">
+                    <option value="">All Categories</option>
+                    <option value="Assign">Assignment</option>
+                    <option value="Proj">Projects</option>
+                    <option value="Exam">Examinations</option>
+                    <option value="Perso">Personal Activities</option>
+                </select>
+                <button id="View_btt" type="button">View All</button>
+            </div>
+
+            <button id="Categories_btt" type="button" class="category-button">Apply Category Filter</button>
+            <div id="Task_Render"></div>
+        </section>
     </main>
     <footer>
-        <span>Created by Oreofeoluwa fesobi</span>
+        <span>Created by Oreofeoluwa Fesobi</span>
     </footer>
+    <script src="./js/main.js"></script>
 </body>
 </html>
